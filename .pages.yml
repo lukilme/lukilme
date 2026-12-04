@@ -1,3 +1,10 @@
+i18n:
+  default: pt
+  locales:
+    - code: pt
+      label: Português
+    - code: en
+      label: English
 content:
   - name: projects
     label: Projects
@@ -6,53 +13,51 @@ content:
     filename: "{primary}.json"
     subfolders: false
 
+    i18n:
+      scheme: fields
+
     view:
       primary: slug
       fields:
         - title
         - slug
         - featured
-      default:
-        sort: title
-        order: asc
 
     fields:
       - name: slug
         label: Slug
         type: string
         required: true
-        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
 
       - name: title
         label: Title
         type: string
+        localized: true
         required: true
 
       - name: summary
         label: Summary
         type: text
+        localized: true
         required: true
 
       - name: stack
         label: Tech Stack
         type: string
         list: true
-        required: true
 
       - name: metrics
         label: Metrics
         type: object
         list: true
+        localized: true
         fields:
           - name: label
             label: Label
             type: string
-            required: true
-
           - name: value
             label: Value
             type: string
-            required: true
 
       - name: repoUrl
         label: Repository URL
@@ -61,8 +66,6 @@ content:
       - name: featured
         label: Featured
         type: boolean
-        required: true
-        default: false
 
   - name: articles
     label: Articles
@@ -71,43 +74,42 @@ content:
     filename: "{primary}.json"
     subfolders: false
 
+    i18n:
+      scheme: fields
+
     view:
-      primary: title
+      primary: slug
       fields:
         - title
         - publishedAt
-        - readingMinutes
-      default:
-        sort: publishedAt
-        order: desc
 
     fields:
       - name: slug
         label: Slug
         type: string
         required: true
-        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
 
       - name: title
         label: Title
         type: string
+        localized: true
         required: true
 
       - name: excerpt
         label: Excerpt
         type: text
+        localized: true
         required: true
 
       - name: publishedAt
         label: Published At
         type: date
         required: true
-        options:
-          format: "yyyy-MM-dd"
 
       - name: readingMinutes
-        label: Reading Time (minutes)
+        label: Reading Time
         type: number
+        localized: true
         required: true
 
   - name: certificates
@@ -117,15 +119,15 @@ content:
     filename: "{primary}.json"
     subfolders: false
 
+    i18n:
+      scheme: fields
+
     view:
-      primary: title
+      primary: id
       fields:
         - title
         - issuer
         - issuedAt
-      default:
-        sort: issuedAt
-        order: desc
 
     fields:
       - name: id
@@ -136,6 +138,7 @@ content:
       - name: title
         label: Title
         type: string
+        localized: true
         required: true
 
       - name: issuer
@@ -147,8 +150,6 @@ content:
         label: Issued At
         type: date
         required: true
-        options:
-          format: "yyyy-MM-dd"
 
       - name: credentialUrl
         label: Credential URL
