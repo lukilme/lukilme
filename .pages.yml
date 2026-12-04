@@ -40,6 +40,12 @@ content:
         type: text
         localized: true
         required: true
+        
+      - name: imgUrl
+        label: Image URL
+        type: string
+        localized: true
+        list: true
 
       - name: stack
         label: Tech Stack
@@ -95,6 +101,12 @@ content:
         localized: true
         required: true
 
+      - name: imgUrl
+        label: Image URL
+        type: string
+        localized: true
+        list: true
+
       - name: excerpt
         label: Excerpt
         type: text
@@ -145,6 +157,12 @@ content:
         label: Issuer
         type: string
         required: true
+        
+      - name: imgUrl
+        label: Image URL
+        type: string
+        localized: true
+        list: true
 
       - name: issuedAt
         label: Issued At
