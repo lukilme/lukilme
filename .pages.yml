@@ -1,0 +1,155 @@
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/content/projects
+    filename: "{primary}.json"
+    subfolders: false
+
+    view:
+      primary: slug
+      fields:
+        - title
+        - slug
+        - featured
+      default:
+        sort: title
+        order: asc
+
+    fields:
+      - name: slug
+        label: Slug
+        type: string
+        required: true
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: summary
+        label: Summary
+        type: text
+        required: true
+
+      - name: stack
+        label: Tech Stack
+        type: string
+        list: true
+        required: true
+
+      - name: metrics
+        label: Metrics
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+            required: true
+
+          - name: value
+            label: Value
+            type: string
+            required: true
+
+      - name: repoUrl
+        label: Repository URL
+        type: string
+
+      - name: featured
+        label: Featured
+        type: boolean
+        required: true
+        default: false
+
+  - name: articles
+    label: Articles
+    type: collection
+    path: src/content/articles
+    filename: "{primary}.json"
+    subfolders: false
+
+    view:
+      primary: title
+      fields:
+        - title
+        - publishedAt
+        - readingMinutes
+      default:
+        sort: publishedAt
+        order: desc
+
+    fields:
+      - name: slug
+        label: Slug
+        type: string
+        required: true
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: excerpt
+        label: Excerpt
+        type: text
+        required: true
+
+      - name: publishedAt
+        label: Published At
+        type: date
+        required: true
+        options:
+          format: "yyyy-MM-dd"
+
+      - name: readingMinutes
+        label: Reading Time (minutes)
+        type: number
+        required: true
+
+  - name: certificates
+    label: Certificates
+    type: collection
+    path: src/content/certificates
+    filename: "{primary}.json"
+    subfolders: false
+
+    view:
+      primary: title
+      fields:
+        - title
+        - issuer
+        - issuedAt
+      default:
+        sort: issuedAt
+        order: desc
+
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: issuer
+        label: Issuer
+        type: string
+        required: true
+
+      - name: issuedAt
+        label: Issued At
+        type: date
+        required: true
+        options:
+          format: "yyyy-MM-dd"
+
+      - name: credentialUrl
+        label: Credential URL
+        type: string
