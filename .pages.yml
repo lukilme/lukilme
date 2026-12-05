@@ -5,6 +5,7 @@ i18n:
       label: Português
     - code: en
       label: English
+
 content:
   - name: projects
     label: Projects
@@ -40,12 +41,20 @@ content:
         type: text
         localized: true
         required: true
-        
+
       - name: imgUrl
-        label: Image URL
-        type: string
-        localized: true
+        label: Images
+        type: object
         list: true
+        localized: true
+        fields:
+          - name: url
+            label: Image URL
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
 
       - name: stack
         label: Tech Stack
@@ -102,10 +111,18 @@ content:
         required: true
 
       - name: imgUrl
-        label: Image URL
-        type: string
-        localized: true
+        label: Images
+        type: object
         list: true
+        localized: true
+        fields:
+          - name: url
+            label: Image URL
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
 
       - name: excerpt
         label: Excerpt
@@ -157,12 +174,20 @@ content:
         label: Issuer
         type: string
         required: true
-        
+
       - name: imgUrl
-        label: Image URL
-        type: string
-        localized: true
+        label: Images
+        type: object
         list: true
+        localized: true
+        fields:
+          - name: url
+            label: Image URL
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
 
       - name: issuedAt
         label: Issued At
