@@ -23,6 +23,7 @@ content:
         - title
         - slug
         - featured
+        - sumamry
 
     fields:
       - name: slug
