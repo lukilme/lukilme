@@ -1,0 +1,24 @@
+{
+  "title": {
+    "pt": "Certificado de otário",
+    "en": "Certificate of a sucker"
+  },
+  "imgUrl": {
+    "en": [
+      {
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUWo6kJ_mBTp90Zi8m2Mi_wdgzQrnbLWCh32oJ4QpzRtPM3MkL3cR4hSes&s=10",
+        "description": "image description"
+      }
+    ],
+    "pt": [
+      {
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUWo6kJ_mBTp90Zi8m2Mi_wdgzQrnbLWCh32oJ4QpzRtPM3MkL3cR4hSes&s=10",
+        "description": "descrição da imagem"
+      }
+    ]
+  },
+  "issuedAt": "2026-12-05",
+  "id": "423423sdfwdstrf2454rwesf",
+  "issuer": "Myself",
+  "credentialUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUWo6kJ_mBTp90Zi8m2Mi_wdgzQrnbLWCh32oJ4QpzRtPM3MkL3cR4hSes&s=10"
+}
