@@ -20,10 +20,14 @@ content:
     view:
       primary: slug
       fields:
-        - title
         - slug
-        - featured
+        - title
         - summary
+        - stack
+        - featured
+        - imgUrl
+        - metrics
+        - repoUrl
 
     fields:
       - name: slug
