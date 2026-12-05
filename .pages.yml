@@ -102,6 +102,10 @@ content:
       fields:
         - title
         - publishedAt
+        - slug
+        - readingMinutes
+        - excerpt
+        - imgUrl
 
     fields:
       - name: slug
@@ -162,6 +166,8 @@ content:
         - title
         - issuer
         - issuedAt
+        - imgUrl
+        - credentialUrl
 
     fields:
       - name: id
