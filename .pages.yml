@@ -185,6 +185,18 @@ content:
         label: Issuer
         type: string
         required: true
+      
+      - name: summary
+        label: Summary
+        type: text
+        localized: true
+        required: true
+        
+      - name: description
+        label: Description
+        type: text
+        localized: true
+        required: true
 
       - name: imgUrl
         label: Images
