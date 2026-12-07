@@ -106,6 +106,8 @@ content:
         - readingMinutes
         - excerpt
         - imgUrl
+        - description
+        - summary
 
     fields:
       - name: slug
@@ -168,6 +170,8 @@ content:
         - issuedAt
         - imgUrl
         - credentialUrl
+        - description
+        - summary
 
     fields:
       - name: id
