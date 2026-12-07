@@ -12,7 +12,8 @@
   },
   "publishedAt": "2026-05-25",
   "readingMinutes": {
-    "en": 10
+    "en": 10,
+    "pt": 10
   },
   "slug": "LLM-driven-observability-5G-networks"
 }
