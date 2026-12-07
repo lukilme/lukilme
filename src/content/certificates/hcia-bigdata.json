@@ -1,0 +1,32 @@
+{
+  "title": {
+    "en": "HCIA-Big Data (Huawei Certified ICT Associate)",
+    "pt": "HCIA-Big Data (Associado de TIC Certificado pela Huawei)"
+  },
+  "summary": {
+    "pt": "Certificação de nível associado focada nos fundamentos arquiteturais, funcionamento interno, operação e governança de ecossistemas de Big Data e plataformas distribuídas (Huawei FusionInsight HD e ecossistema Apache Hadoop).",
+    "en": "Associate-level certification focused on the architectural foundations, internal workings, operation, and governance of Big Data ecosystems and distributed platforms (Huawei FusionInsight HD and the Apache Hadoop ecosystem)."
+  },
+  "description": {
+    "pt": "* **Fundamentos e Arquitetura de Plataformas Big Data:** Compreensão dos paradigmas de processamento distribuído, cenários de aplicação corporativa, arquitetura de clusters Huawei FusionInsight HD e soluções de infraestrutura baseadas em arquitetura Kunpeng.\n* **Armazenamento Distribuído e Coordenação de Cluster:** Domínio sobre a arquitetura de blocos, replicação e mecanismos de tolerância a falhas do sistema de arquivos distribuído (HDFS), bem como serviços de coordenação, sincronização de estado e eleição de líder em ambientes distribuídos (Apache ZooKeeper).\n* **Processamento Distribuído e Gestão de Recursos:** Entendimento do ciclo de execução de tarefas em disco (MapReduce), alocação dinâmica de recursos e gerenciamento de filas de execução (YARN), além de processamento distribuído em memória de alta velocidade (Apache Spark).\n* **Bancos de Dados NoSQL, Data Warehouse e Cache:** Operação e estruturação de dados em bancos não relacionais orientados a colunas (HBase), modelagem de tabelas e execução de consultas analíticas em SQL distribuído (Apache Hive) e gerenciamento de estruturas de dados em memória (Redis).\n* **Ingestão, Mensageria e Processamento de Eventos:** Configuração de fluxos de coleta e agregação de logs (Apache Flume), estruturação de tópicos e partições em sistemas de mensageria (Apache Kafka), indexação e busca distribuída (Elasticsearch) e fundamentos de processamento contínuo de dados (Apache Flink).\n* **Segurança e Governança de Dados:** Implementação e administração de mecanismos de autenticação unificada, autorização e controle de acesso em clusters multiusuário utilizando protocolos Kerberos e LDAP.\n\nCertificate No.010101801113810018611409",
+    "en": "* **Big Data Platform Fundamentals and Architecture:** Understanding distributed processing paradigms, enterprise application scenarios, the Huawei FusionInsight HD cluster architecture, and infrastructure solutions based on the Kunpeng architecture.\n* **Distributed Storage and Cluster Coordination:** Proficiency in the block architecture, replication, and fault-tolerance mechanisms of distributed file systems (HDFS), as well as coordination services, state synchronization, and leader election in distributed environments (Apache ZooKeeper).\n* **Distributed Processing and Resource Management:** Understanding the task execution lifecycle (MapReduce), dynamic resource allocation and queue management (YARN), and high-speed in-memory distributed processing (Apache Spark).\n* **NoSQL Databases, Data Warehousing, and Caching:** Data structuring and operation in column-oriented non-relational databases (HBase), table modeling and analytical query execution using distributed SQL (Apache Hive), and the management of in-memory data structures (Redis).\n* **Ingestion, Messaging, and Event Processing:** Configuring log collection and aggregation flows (Apache Flume), structuring topics and partitions in messaging systems (Apache Kafka), distributed indexing and search (Elasticsearch), and the fundamentals of continuous data processing (Apache Flink).\n* **Data Security and Governance:** Implementing and administering unified authentication, authorization, and access control mechanisms in multi-user clusters using Kerberos and LDAP protocols.\n\nCertificate No.010101801113810018611409"
+  },
+  "imgUrl": {
+    "en": [
+      {
+        "url": "https://drive.google.com/file/d/1RNN0_-lDZGMvUAh_yFevogFW4w3NBehN/view?usp=sharing",
+        "description": "HCIA certification PDF"
+      }
+    ],
+    "pt": [
+      {
+        "description": "PDF da certificação de HCIA",
+        "url": "https://drive.google.com/file/d/1RNN0_-lDZGMvUAh_yFevogFW4w3NBehN/view?usp=sharing"
+      }
+    ]
+  },
+  "issuedAt": "2026-12-07",
+  "credentialUrl": "https://e.huawei.com/cn/talent/#/cert/certificate-verification",
+  "issuer": "Huawei Technologies",
+  "id": "hcia-bigdata"
+}
