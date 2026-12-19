@@ -172,6 +172,7 @@ content:
         - credentialUrl
         - description
         - summary
+        - iconRef
 
     fields:
       - name: id
@@ -189,7 +190,12 @@ content:
         label: Issuer
         type: string
         required: true
-      
+        
+      - name: iconReference
+        label: iconRef
+        type: string
+        required: true
+        
       - name: summary
         label: Summary
         type: text
@@ -223,4 +229,192 @@ content:
 
       - name: credentialUrl
         label: Credential URL
+        type: string
+
+  - name: experience
+    label: Experiences
+    type: collection
+    path: src/content/experiences
+    filename: "{primary}.json"
+    subfolders: false
+  
+    i18n:
+      scheme: fields
+  
+    view:
+      primary: id
+      fields:
+        - title
+        - issuer
+        - issuedAt
+        - issuedUtil
+        - imgUrl
+        - credentialUrl
+        - description
+        - projects
+        - summary
+        - iconRef
+  
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+  
+      - name: title
+        label: Title
+        type: string
+        localized: true
+        required: true
+  
+      - name: issuer
+        label: Issuer
+        type: string
+        required: true
+  
+      - name: iconRef
+        label: Icon Reference
+        type: string
+        required: true
+  
+      - name: issuedAt
+        label: Start Date
+        type: date
+        required: true
+  
+      - name: issuedUtil
+        label: End Date
+        type: date
+  
+      - name: summary
+        label: Summary
+        type: text
+        localized: true
+        required: true
+  
+      - name: description
+        label: Description
+        type: text
+        localized: true
+        required: true
+  
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: idProject
+            label: Project ID
+            type: string
+            
+          - name: nameProject
+            label: Project Name
+            type: string
+  
+      - name: imgUrl
+        label: Images
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: url
+            label: Image URL
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
+  
+      - name: credentialUrl
+        label: Credential URL
+        type: string
+  
+  
+  - name: lab
+    label: Labs
+    type: collection
+    path: src/content/labs
+    filename: "{primary}.json"
+    subfolders: false
+  
+    i18n:
+      scheme: fields
+  
+    view:
+      primary: id
+      fields:
+        - title
+        - imgUrl
+        - credentialUrl
+        - description
+        - category
+        - summary
+        - iconRef
+        - gitUrlRef
+  
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+  
+      - name: title
+        label: Title
+        type: string
+        localized: true
+        required: true
+  
+      - name: iconRef
+        label: Icon Reference
+        type: string
+        required: true
+  
+      - name: summary
+        label: Summary
+        type: text
+        localized: true
+        required: true
+  
+      - name: description
+        label: Description
+        type: text
+        localized: true
+        required: true
+  
+      - name: imgUrl
+        label: Images
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: url
+            label: Image URL
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
+            
+      - name: category
+        label: Categories
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: name
+            label: Name Category
+            type: string
+            required: true
+  
+          - name: summary
+            label: Summary
+            type: string
+  
+      - name: credentialUrl
+        label: Credential URL
+        type: string
+  
+      - name: gitUrlRef
+        label: Git Repository URL
         type: string
