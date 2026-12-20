@@ -35,5 +35,9 @@
   },
   "featured": true,
   "slug": "testing-system",
-  "repoUrl": "https://github.com/lukilme/lukilme.git"
+  "repoUrl": "https://github.com/lukilme/lukilme.git",
+  "description": {
+    "en": "it is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test project",
+    "pt": "it is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test project"
+  }
 }
