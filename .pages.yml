@@ -26,6 +26,7 @@ content:
         - stack
         - featured
         - imgUrl
+        - description
         - metrics
         - repoUrl
 
@@ -86,6 +87,12 @@ content:
       - name: featured
         label: Featured
         type: boolean
+        
+      - name: description
+        label: Description
+        type: text
+        localized: true
+        required: true
 
   - name: articles
     label: Articles
