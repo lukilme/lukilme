@@ -1,0 +1,27 @@
+{
+  "title": {
+    "pt": "Love Letter Lib - L3",
+    "en": "Love Letter Lib - L3"
+  },
+  "summary": {
+    "en": "Analysis of performance indicators for the administrative center of Paraíba. Creating a vision focused on anomalies and exploring hidden indicators",
+    "pt": "Análise de indicadores de desempenho do Centro Administrativo da Paraíba. Criação de uma visão voltada para anomalias e exploração de indicadores ocultos"
+  },
+  "imgUrl": {},
+  "stack": [
+    "jupyter-notebook",
+    "python",
+    "duckdb",
+    "SQL",
+    "pandas",
+    "numpy"
+  ],
+  "metrics": {},
+  "featured": true,
+  "description": {
+    "en": "IDK, late i do something",
+    "pt": "IDK, late i do something"
+  },
+  "slug": "loveletter-research",
+  "repoUrl": "https://github.com/lukilme/lover-letter-lib"
+}
