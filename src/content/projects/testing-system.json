@@ -1,11 +1,11 @@
 {
   "title": {
-    "pt": "Titulo de Teste",
-    "en": "Test Title"
+    "pt": "Portfolio Web",
+    "en": "Portfolio Web"
   },
   "summary": {
-    "pt": "ẽ o teste da inserção de um projeto teste",
-    "en": "it is the test of the insertion of a test project"
+    "pt": "portfolio construido e feito para hospedar uma pequena demonstração das minhas hbailidade e trabalho.\n",
+    "en": "A portfolio built and designed to host a small showcase of my skills and work."
   },
   "imgUrl": {
     "pt": [
@@ -14,30 +14,33 @@
         "url": "https://i.pinimg.com/736x/59/40/a4/5940a4963fc0ce6a2a9c1d9583a48034.jpg"
       }
     ],
-    "en": [
-      {
-        "description": "test image",
-        "url": "https://i.pinimg.com/736x/59/40/a4/5940a4963fc0ce6a2a9c1d9583a48034.jpg"
-      }
-    ]
+    "en": []
   },
   "stack": [
-    "python",
-    "javascript"
+    "astro",
+    "pages-cms",
+    "typescript",
+    "SEO",
+    "i18n",
+    "github-actions",
+    "CSS",
+    "tailwind",
+    "FSD",
+    "three-js"
   ],
   "metrics": {
     "en": [
       {
-        "label": "something",
-        "value": "54"
+        "label": "Online",
+        "value": "True"
       }
     ]
   },
   "featured": true,
-  "slug": "testing-system",
-  "repoUrl": "https://github.com/lukilme/lukilme.git",
+  "slug": "portfolio",
+  "repoUrl": "https://github.com/lukilme/portfolio",
   "description": {
-    "en": "it is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test\n## Seila testando...\n<h4>construção abstrata</h4>\nprojectit is the test of the insertion of a test projectit is the test of the insertion of a test project",
-    "pt": "it is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test projectit is the test of the insertion of a test\n## Seila testando...\n<h4>construção abstrata</h4>\nprojectit is the test of the insertion of a test projectit is the test of the insertion of a test project"
+    "en": "Layers (FSD): app → pages → widgets → features → entities → shared. Imports only flow downward through the hierarchy; aliases are defined in `tsconfig.json` (`@app`, `@widgets`, `@features`, `@entities`, `@shared`).\n\n- Theme: `data-theme=\"light|dark\"` on the `<html>` element, set via an inline script before the first paint (priority: saved preference → system setting → default to dark). Light-mode tokens are defined in `tokens.css`. Store: `features/theme-switcher`.\n- Language: Static routes `/pt/*` and `/en/*` (under `src/pages/[lang]`), with typed dictionaries in `shared/i18n` and `hreflang` + `x-default` tags in the `<head>`. The root path (`/`) redirects based on a saved preference or the user's browser language.\n- SEO: Language-specific homepages include JSON-LD `Person` structured data, containing the name, alternative name, domain, and social media profiles.\n- Error pages: `src/pages/404.astro` handles missing routes, while `src/pages/500.astro` serves as the destination for unhandled JavaScript exceptions in the browser. Since the site is static, the latter does not represent an actual HTTP 500 server response; server-side errors depend on the hosting provider.\n- CMS and i18n: The `ContentProvider` receives a `locale` and adapts multilingual CMS fields into content ready for rendering. Dictionaries in `shared/i18n` are strictly for UI text; they do not replace or override content sourced from the CMS.\n- CI: GitHub Actions installs dependencies and executes `astro build` on every push and pull request.\n- Adding a language: Add it to `LOCALES`, create a `shared/i18n/<code\\>.ts` file (typed using `Dictionary`), and register it in `i18n/index.ts`.",
+    "pt": "Camadas (FSD): app → pages → widgets → features → entities → shared. Imports só descem na hierarquia; aliases em tsconfig.json (@app, @widgets, @features, @entities, @shared).\n\n- Tema: data-theme=\"light|dark\" em <html>, definido por script inline antes do 1º paint (preferência salva → sistema → escuro). Tokens claros em tokens.css. Store: features/theme-switcher.\n- Idioma: rotas estáticas /pt/* e /en/* (src/pages/[lang]), dicionários tipados em shared/i18n, hreflang + x-default no <head>. / redireciona por preferência salva → idioma do navegador.\n- SEO: as páginas iniciais por idioma incluem dados estruturados JSON-LD Person com nome, nome alternativo, domínio e perfis sociais.\n- Páginas de erro: src/pages/404.astro trata rotas não encontradas e src/pages/500.astro é o destino para exceções JavaScript não tratadas no navegador. Como o site é estático, o segundo caso não representa uma resposta HTTP 500 do servidor; erros de servidor dependem do host.\n- CMS e i18n: ContentProvider recebe locale e adapta campos multilíngues do CMS para conteúdo pronto para renderização. Dicionários em shared/i18n são apenas textos da interface; não substituem nem sobrescrevem conteúdo do CMS.\n - CI: GitHub Actions instala as dependências e executa astro build em cada push e pull request.\n - idioma: adicione em LOCALES, crie shared/i18n/<codigo>.ts tipado com Dictionary e registre em i18n/index.ts.\n"
   }
 }
