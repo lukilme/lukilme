@@ -8,12 +8,7 @@
     "en": "A portfolio built and designed to host a small showcase of my skills and work."
   },
   "imgUrl": {
-    "pt": [
-      {
-        "description": "imagem de teste",
-        "url": "https://i.pinimg.com/736x/59/40/a4/5940a4963fc0ce6a2a9c1d9583a48034.jpg"
-      }
-    ],
+    "pt": [],
     "en": []
   },
   "stack": [
