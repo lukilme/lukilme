@@ -113,7 +113,6 @@ content:
         - readingMinutes
         - excerpt
         - imgUrl
-        - description
         - summary
 
     fields:
@@ -147,7 +146,13 @@ content:
         type: text
         localized: true
         required: true
-
+        
+      - name: summary
+        label: Summary
+        type: text
+        localized: true
+        required: true
+        
       - name: publishedAt
         label: Published At
         type: date
